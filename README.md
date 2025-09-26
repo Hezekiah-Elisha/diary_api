@@ -26,4 +26,4 @@ To run the project, run the following:
 The API has the following endpoints:
 1. `GET /diaries` - Get all diaries
 
-To be continued, it will be doneHey, Cortana. Direct face to face. 
+To be continued, it will be doneHey, Cortana. Direct face to face. Meeting. Probably. Meeting up. 
